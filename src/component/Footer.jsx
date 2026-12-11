@@ -191,7 +191,10 @@ export default function Footer() {
         {/* ============ BOTTOM BAR ============ */}
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-3 text-center md:text-left">
           <p className="text-slate-500 text-sm">
-            © {new Date().getFullYear()} ZenTech Digital Solution. All rights reserved.
+            © {new Date().getFullYear()}  2026 ZenTech Digital Solution·Noida Sector 62A.
+          </p>
+          <p className="text-slate-500 text-sm">
+             Registered in Government of India, Registered number UP-29-0273267. Registered office: Khoda Colony Sector 62A Noida, Ghaziabad, Uttar Pradesh
           </p>
           <p className="text-slate-500 text-xs">
             Made with{" "}
@@ -199,7 +202,6 @@ export default function Footer() {
             in India
           </p>
         </div>
-
       </div>
     </footer>
   );
